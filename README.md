@@ -15,7 +15,7 @@
 - Works directly in the browser  
 - No installation required    
 ---
-## 📂 How to Use
+## 📂 How to Use  
 1. Open any demo link above    
 2. Start using the application directly  
 3. Explore different tools  
