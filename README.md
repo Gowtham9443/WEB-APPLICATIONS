@@ -12,7 +12,7 @@
 ## 📌 Features     
 - Simple and user-friendly UI        
 - Lightweight applications    
-- Works directly in the browser  
+- Works directly in the browser     
 - No installation required    
 ---
 ## 📂 How to Use       
